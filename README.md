@@ -13,22 +13,21 @@
 
 ## 🏗️ Структура проекта
 
-matrix-benchmark/
-├── CMakeLists.txt # Конфигурация сборки CMake
-├── main.cpp # Основная программа бенчмаркинга
-├── matrix.h # Заголовочный файл с объявлениями
-├── matrix.cpp # Реализация операций с матрицами
-├── analysis.py # Python скрипт для анализа результатов
-├── graph.md # Руководство по анализу графиков
-├── results/ # Папка с результатами (создается автоматически)
-│ ├── matrix_benchmark_10.csv
-│ ├── matrix_benchmark_50.csv
-│ ├── matrix_benchmark_100.csv
-│ ├── matrix_benchmark_1500.csv
-│ ├── matrix_benchmark_all.csv
-│ ├── performance_summary.csv
-│ └── plots/ # Графики и визуализации
-└── build/ # Папка сборки (создается пользователем)
+- `CMakeLists.txt` - Конфигурация сборки CMake
+- `main.cpp` - Основная программа бенчмаркинга  
+- `matrix.h` - Заголовочный файл с объявлениями
+- `matrix.cpp` - Реализация операций с матрицами
+- `analysis.py` - Python скрипт для анализа результатов
+- `graph.md` - Руководство по анализу графиков
+- `results/` - Папка с результатами (создается автоматически)
+  - `matrix_benchmark_10.csv`
+  - `matrix_benchmark_50.csv`
+  - `matrix_benchmark_100.csv`
+  - `matrix_benchmark_1500.csv`
+  - `matrix_benchmark_all.csv`
+  - `performance_summary.csv`
+  - `plots/` - Графики и визуализации
+- `build/` - Папка сборки (создается пользователем)
 
 
 
