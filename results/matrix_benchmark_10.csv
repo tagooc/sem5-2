@@ -1,7 +1,0 @@
-algorithm,matrix_size,time_ms
-ijk,10,0.002
-ikj,10,0.001
-jik,10,0.002
-jki,10,0.002
-kij,10,0.001
-kji,10,0.002

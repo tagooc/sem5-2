@@ -5,7 +5,7 @@ import numpy as np
 from scipy.optimize import curve_fit
 
 # Загружаем данные
-df = pd.read_csv('results/matrix_benchmark_all.csv')
+df = pd.read_csv('results/MatrixTimeAll.csv')
 ijk_data = df[df['algorithm'] == 'ijk']
 
 sizes = ijk_data['matrix_size']

@@ -1,0 +1,7 @@
+algorithm,matrix_size,time_ms
+ijk,250,30.329
+ikj,250,6.025
+jik,250,30.464
+jki,250,99.703
+kij,250,6.844
+kji,250,97.533

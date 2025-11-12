@@ -90,7 +90,7 @@ void write_to_csv(const vector<vector<BenchmarkResult>>& all_results, const stri
 
 int main() {
     // Размеры матриц для тестирования
-    vector<int> matrix_sizes = {10, 50, 100, 1500};
+    vector<int> matrix_sizes = {10, 50, 75, 200, 250, 400, 500};
     
     // Вектор для хранения всех результатов
     vector<vector<BenchmarkResult>> all_results;
@@ -101,13 +101,13 @@ int main() {
         all_results.push_back(results);
         
         // Сохраняем промежуточные результаты после каждого размера
-        string filename = "matrix_benchmark_" + to_string(size) + ".csv";
+        string filename = "results/MatrixTime" + to_string(size) + ".csv";
         vector<vector<BenchmarkResult>> current_results = {results};
         write_to_csv(current_results, filename);
     }
-    
+
     // Сохраняем все результаты в один файл
-    write_to_csv(all_results, "matrix_benchmark_all.csv");
+    write_to_csv(all_results, "results/MatrixTimeAll.csv");
     
     cout << "All benchmarks completed!" << endl;
     
